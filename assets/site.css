@@ -1,4 +1,4 @@
-/* tknz Stocks — site styles. Plain CSS, no build step.
+/* tknz stocks — site styles. Plain CSS, no build step.
    Type: Host Grotesk (display + text) / Geist Mono (data, labels). Both SIL OFL 1.1, self-hosted.
    Palette: brand black, white, and the lime dot sampled from the tknz brand mark (#b4ff6a). */
 
@@ -203,7 +203,6 @@ main:focus { outline: none; }
 .wordmark-product {
   font-family: var(--mono);
   font-size: var(--step--1);
-  text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink-2);
 }
@@ -796,7 +795,7 @@ main p, main li, main dd { overflow-wrap: anywhere; }
   body, .band { background: #fff; color: #000; }
 }
 
-/* ---------- Hero TestFlight CTA ---------- */
+/* ---------- Hero App Store CTA ---------- */
 .hero-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; }
 .hero-cta .cta-note { margin: 0; font-size: var(--step--1); }
 

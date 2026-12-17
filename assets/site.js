@@ -1,4 +1,4 @@
-/* tknz Stocks — progressive motion. Content is fully visible without this file.
+/* tknz stocks — progressive motion. Content is fully visible without this file.
    Scroll reveal + light screenshot parallax, both skipped under prefers-reduced-motion. */
 (function () {
   "use strict";
